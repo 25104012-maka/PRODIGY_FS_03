@@ -1,0 +1,766 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ===========================
+   BODY
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    color:white;
+
+    background:linear-gradient(-45deg,#1d2340,#2b2555,#17263f,#101827);
+
+    background-size:400% 400%;
+
+    animation:backgroundMove 12s ease infinite;
+
+    min-height:100vh;
+
+}
+
+
+/* Animated Background */
+
+@keyframes backgroundMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:20px 60px;
+
+background:rgba(10,15,30,.95);
+
+border-bottom:2px solid #d4af37;
+
+position:sticky;
+
+top:0;
+
+z-index:1000;
+
+}
+
+
+/* Logo */
+
+header h1{
+
+color:#d4af37;
+
+font-size:42px;
+
+font-family:'Cinzel',serif;
+
+font-style:italic;
+
+}
+
+
+/* ===========================
+   NAVIGATION
+=========================== */
+
+nav{
+
+display:flex;
+
+gap:30px;
+
+}
+
+
+nav a{
+
+text-decoration:none;
+
+color:white;
+
+font-size:18px;
+
+font-weight:600;
+
+letter-spacing:1px;
+
+transition:.4s;
+
+padding:8px;
+
+}
+
+
+nav a:hover{
+
+color:#d4af37;
+
+border-bottom:2px solid #d4af37;
+
+}
+
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+text-align:center;
+
+padding:80px 30px;
+
+}
+
+
+.hero h2{
+
+font-size:70px;
+
+font-family:'Cinzel',serif;
+
+font-style:italic;
+
+color:white;
+
+margin-bottom:20px;
+
+}
+
+
+.hero p{
+
+font-size:22px;
+
+font-style:italic;
+
+color:#d8d8d8;
+
+margin-bottom:30px;
+
+}
+
+
+/* ===========================
+   SEARCH
+=========================== */
+
+#search{
+
+width:350px;
+
+padding:15px;
+
+border-radius:10px;
+
+border:1px solid #d4af37;
+
+background:rgba(255,255,255,.08);
+
+color:white;
+
+font-size:18px;
+
+outline:none;
+
+}
+
+
+#search::placeholder{
+
+color:#cccccc;
+
+}
+
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+button{
+
+background:#d4af37;
+
+color:#111;
+
+padding:14px 30px;
+
+border:none;
+
+border-radius:8px;
+
+font-size:16px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.4s;
+
+margin:10px;
+
+}
+
+
+button:hover{
+
+background:#f7d76d;
+
+transform:translateY(-4px);
+
+box-shadow:0 0 20px #d4af37;
+
+}
+
+
+/* ===========================
+   SECTION TITLE
+=========================== */
+
+h2{
+
+text-align:center;
+
+font-size:42px;
+
+font-family:'Cinzel',serif;
+
+color:#d4af37;
+
+margin:30px;
+
+}
+/* ===========================
+   PRODUCTS
+=========================== */
+
+.products{
+
+display:flex;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:30px;
+
+padding:40px;
+
+}
+
+
+/* ===========================
+   PRODUCT CARD
+=========================== */
+
+.card{
+
+width:280px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid #d4af37;
+
+border-radius:20px;
+
+padding:20px;
+
+text-align:center;
+
+backdrop-filter:blur(10px);
+
+box-shadow:0 8px 25px rgba(0,0,0,.4);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 25px #d4af37;
+
+}
+
+
+/* ===========================
+   PRODUCT IMAGE
+=========================== */
+
+.card img{
+
+width:200px;
+
+height:200px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+margin-bottom:15px;
+
+}
+
+
+/* ===========================
+   PRODUCT NAME
+=========================== */
+
+.card h3{
+
+font-size:24px;
+
+font-family:'Cinzel',serif;
+
+color:#ffffff;
+
+margin-bottom:10px;
+
+}
+
+
+/* ===========================
+   PRODUCT PRICE
+=========================== */
+
+.card p{
+
+font-size:20px;
+
+color:#d4af37;
+
+font-weight:bold;
+
+margin-bottom:15px;
+
+}
+
+
+/* ===========================
+   FORMS
+=========================== */
+
+form{
+
+width:60%;
+
+margin:40px auto;
+
+background:rgba(255,255,255,.08);
+
+padding:35px;
+
+border-radius:20px;
+
+border:1px solid #d4af37;
+
+backdrop-filter:blur(10px);
+
+}
+
+
+input,
+textarea,
+select{
+
+width:100%;
+
+padding:15px;
+
+margin:12px 0;
+
+background:#1c2745;
+
+border:1px solid #d4af37;
+
+border-radius:10px;
+
+font-size:16px;
+
+color:white;
+
+outline:none;
+
+}
+
+
+input::placeholder,
+textarea::placeholder{
+
+color:#cccccc;
+
+}
+
+
+/* ===========================
+   CART TABLE
+=========================== */
+
+table{
+
+width:90%;
+
+margin:30px auto;
+
+border-collapse:collapse;
+
+background:rgba(255,255,255,.08);
+
+border-radius:15px;
+
+overflow:hidden;
+
+}
+
+
+th{
+
+background:#d4af37;
+
+color:#111;
+
+padding:18px;
+
+font-size:18px;
+
+}
+
+
+td{
+
+padding:15px;
+
+text-align:center;
+
+color:white;
+
+border-bottom:1px solid rgba(255,255,255,.2);
+
+}
+
+
+td img{
+
+width:80px;
+
+height:80px;
+
+border-radius:10px;
+
+}
+
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+margin-top:60px;
+
+padding:20px;
+
+text-align:center;
+
+background:rgba(10,15,30,.95);
+
+border-top:2px solid #d4af37;
+
+color:#d4af37;
+
+font-size:18px;
+
+}
+/* ===========================
+   ABOUT SECTION
+=========================== */
+
+.about{
+
+width:80%;
+
+margin:40px auto;
+
+padding:30px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid #d4af37;
+
+border-radius:20px;
+
+box-shadow:0 0 20px rgba(212,175,55,.3);
+
+}
+
+
+/* ===========================
+   CONTACT SECTION
+=========================== */
+
+.contact{
+
+display:flex;
+
+justify-content:space-around;
+
+flex-wrap:wrap;
+
+gap:30px;
+
+padding:40px;
+
+}
+
+.contact div{
+
+width:450px;
+
+background:rgba(255,255,255,.08);
+
+padding:30px;
+
+border-radius:20px;
+
+border:1px solid #d4af37;
+
+}
+
+
+/* ===========================
+   TRACK ORDER
+=========================== */
+
+#orderStatus{
+
+width:60%;
+
+margin:30px auto;
+
+padding:30px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid #d4af37;
+
+border-radius:20px;
+
+box-shadow:0 0 20px rgba(212,175,55,.3);
+
+color:white;
+
+}
+
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#18233f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#d4af37;
+
+border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#f5d76e;
+
+}
+
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+.card,
+button,
+input,
+textarea,
+table,
+form{
+
+transition:all .4s ease;
+
+}
+
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media(max-width:900px){
+
+header{
+
+flex-direction:column;
+
+padding:20px;
+
+}
+
+nav{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:15px;
+
+}
+
+.hero h2{
+
+font-size:45px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.products{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.card{
+
+width:90%;
+
+}
+
+form{
+
+width:90%;
+
+}
+
+.contact{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.contact div{
+
+width:90%;
+
+}
+
+table{
+
+width:95%;
+
+font-size:14px;
+
+}
+
+th,
+td{
+
+padding:10px;
+
+}
+
+#search{
+
+width:90%;
+
+}
+
+button{
+
+width:90%;
+
+}
+
+}
+
+
+/* ===========================
+   HOVER EFFECTS
+=========================== */
+
+.card img:hover{
+
+transform:scale(1.05);
+
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+
+border-color:#f5d76e;
+
+box-shadow:0 0 12px rgba(212,175,55,.5);
+
+}
+
+a{
+
+transition:.3s;
+
+}
+
+a:hover{
+
+color:#d4af37;
+
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>🛍 Luxury Store</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="track.html">Track Order</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <h2>Welcome to Luxury Store</h2>
+
+    <p>Find the best products at the best prices.</p>
+
+    <input type="text" id="search" placeholder="Search Products">
+
+    <button onclick="searchProduct()">Search</button>
+
+    <br><br>
+
+    <a href="products.html">
+        <button>🛒 Shop Now</button>
+    </a>
+
+</section>
+
+<section class="products">
+
+    <h2>Featured Products</h2>
+
+    <div class="card">
+        <img src="images/laptop.jpg" alt="Laptop">
+        <h3>Laptop</h3>
+        <p>₹45,999</p>
+        <button onclick="addToCart('Laptop',45999,'images/laptop.jpg')">Add to Cart</button>
+        <button onclick="buyNow('Laptop',45999,'images/laptop.jpg')">Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="images/smartphone.jpg" alt="Smartphone">
+        <h3>Smartphone</h3>
+        <p>₹18,999</p>
+        <button onclick="addToCart('Smartphone',18999,'images/smartphone.jpg')">Add to Cart</button>
+        <button onclick="buyNow('Smartphone',18999,'images/smartphone.jpg')">Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="images/headphones.jpg" alt="Headphones">
+        <h3>Wireless Headphones</h3>
+        <p>₹3,499</p>
+        <button onclick="addToCart('Wireless Headphones',3499,'images/headphones.jpg')">Add to Cart</button>
+        <button onclick="buyNow('Wireless Headphones',3499,'images/headphones.jpg')">Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="images/smartwatch.jpg" alt="Smart Watch">
+        <h3>Smart Watch</h3>
+        <p>₹2,999</p>
+        <button onclick="addToCart('Smart Watch',2999,'images/smartwatch.jpg')">Add to Cart</button>
+        <button onclick="buyNow('Smart Watch',2999,'images/smartwatch.jpg')">Buy Now</button>
+    </div>
+
+</section>
+
+<footer>
+
+    <p>&copy; 2026 Luxury Store | All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
